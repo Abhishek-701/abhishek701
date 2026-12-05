@@ -2,22 +2,22 @@ import { motion } from "framer-motion";
 
 const row1 = [
   "Go", "Java", "Python", "TypeScript", "JavaScript", "SQL",
-  "Spring Boot", "Django", "Node.js", "Kafka", "React", "Angular",
-  "Tailwind CSS", "AWS", "Docker", "Kubernetes",
+  "FastAPI", "Spring Boot", "Django", "Node.js", "Kafka",
+  "React", "Angular", "Tailwind CSS",
 ];
 
 const row2 = [
   "PostgreSQL", "MongoDB", "Redis",
-  "RAG pipelines", "OpenSearch", "pgvector", "LangChain", "LangGraph",
-  "AWS S3", "Lambda", "EMR", "Bedrock",
-  "GitHub Actions", "CI/CD",
+  "LangGraph", "LangChain", "pgvector", "OpenSearch", "RAG pipelines",
+  "LiveKit", "WebRTC", "Deepgram", "Cartesia",
+  "AWS", "Docker", "Kubernetes", "GitHub Actions",
 ];
 
 const categories = [
   { name: "Languages", count: 6 },
-  { name: "Backend", count: 7 },
+  { name: "Backend", count: 8 },
   { name: "Cloud", count: 6 },
-  { name: "AI & Search", count: 5 },
+  { name: "AI & Voice", count: 9 },
   { name: "Frontend", count: 3 },
 ];
 
@@ -62,9 +62,9 @@ const Skills = () => (
           </h2>
         </div>
         <p className="max-w-xs text-sm leading-relaxed text-[#666660]">
-          Languages, backend, cloud, and AI tools I've used at Layered AI,
-          across three internships, and on side projects from ETL to LLM
-          proxies.
+          Languages, backend, cloud, and voice/AI tools I've used at Layered
+          AI, across three internships, and on side projects from ETL to
+          realtime agents.
         </p>
       </motion.div>
     </div>

@@ -4,7 +4,7 @@ const jobs = [
   {
     role: "Software Engineer, AI",
     company: "Layered AI Inc.",
-    where: "Chicago, IL (Remote)",
+    where: "Chicago, Remote",
     when: "Sep 2026 – Present",
     bullets: [
       "Built an automated eval harness for a production voice agent (hand-coded Twilio bridge, Gemini) that scores scripted calls against the live model, backed by 260 offline CI tests. First sweep surfaced 8 unflagged bugs, including incomplete booking readbacks in 23% of decisions.",
@@ -18,7 +18,7 @@ const jobs = [
     where: "Kolhapur, India",
     when: "Jun 2023 – Oct 2023",
     bullets: [
-      "Found sequential query patterns and missing indexes in an Oracle Data Integrator ETL pipeline. Restructured jobs with batch processing and targeted indexes, improving ingestion throughput by 25%.",
+      "Fixed sequential queries and missing indexes in an Oracle Data Integrator ETL pipeline with batching and targeted indexes, improving ingestion throughput by 25%.",
       "Added quantitative analysis features to a Laboratory Information Management System, cutting reporting turnaround by 15%.",
     ],
   },
@@ -28,8 +28,7 @@ const jobs = [
     where: "Mumbai, India",
     when: "Jun 2022 – Jul 2022",
     bullets: [
-      "Delivered a CEO-facing analytics dashboard with interactive KPI charts (Angular, Apex Charts); cut weekly reporting turnaround by 30%.",
-      "Wrote Spring Boot REST APIs backed by MySQL for internal enterprise workflows, covering CRUD, validation, and error handling.",
+      "Built a CEO-facing analytics dashboard (Angular, Apex Charts) that cut weekly reporting turnaround by 30%; shipped Spring Boot REST APIs backed by MySQL.",
     ],
   },
   {

@@ -5,7 +5,7 @@ const items = [
   {
     icon: Code2,
     title: "Full Stack Development",
-    text: "End-to-end apps in React, Next.js, Angular, and Spring Boot, from CEO dashboards at Mobileware to the Zelyx product today.",
+    text: "End-to-end apps in React, Next.js, Angular, and Spring Boot, from CEO dashboards at Mobileware to the support agent and Zelyx today.",
     num: "01",
   },
   {
@@ -23,7 +23,7 @@ const items = [
   {
     icon: Brain,
     title: "AI / ML Integration",
-    text: "Production AI agents, RAG, and LLM proxies. Eval and latency work at Layered AI, FinSight's grounded retrieval, and Zelyx's gate engine.",
+    text: "Production voice agents, RAG, and LLM proxies. Eval and latency work at Layered AI, plus the support agent, FinSight, and Zelyx.",
     num: "04",
   },
 ];

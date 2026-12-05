@@ -44,12 +44,11 @@ const About = () => (
               prospective customers on how AI agents fit into their workflows.
             </p>
             <p>
-              On the side I've built Zelyx (an LLM proxy with spend tracking
-              and budget gates), FinSight (financial research over SEC
-              filings), and CodeContext (live code search for LLM agents). I've
-              also shipped Polyglot, a cross-lingual voice agent, and a
-              computer-use tool that records a browser workflow once and
-              replays it later.
+              On the side I've built a customer support agent with chat and
+              live voice on the same session, Zelyx (an LLM proxy with spend
+              tracking and budget gates), and FinSight (financial research
+              over SEC filings). The support demo is live and password
+              protected — email me if you want access.
             </p>
             <p>
               Before grad school I interned three times in India. At Drishti I

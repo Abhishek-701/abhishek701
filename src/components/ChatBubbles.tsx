@@ -25,7 +25,7 @@ const messages: Message[] = [
   { from: "them", text: "What's your background?" },
   { from: "me",   text: "MS CS at UIC, 3.78 GPA. Software Engineer, AI at Layered. Before that, 3 internships on ETL, dashboards, and APIs." },
   { from: "them", text: "What are you focused on lately?" },
-  { from: "me",   text: "Production AI agent latency, customer workflows, and the systems around LLM apps." },
+  { from: "me",   text: "Production voice agents, eval harnesses, and realtime support with chat plus voice." },
   { from: "them", text: "What do you do outside of coding?" },
   { from: "me",   text: "Soccer, basketball, squash ⚡" },
 ];

@@ -1,60 +1,43 @@
 import { motion } from "framer-motion";
-import { Github, ExternalLink, ArrowUpRight } from "lucide-react";
+import { Github, ExternalLink, ArrowUpRight, Mail } from "lucide-react";
+
+const ACCESS_EMAIL = "walvekarabhishek701@gmail.com";
+const ACCESS_MAILTO = `mailto:${ACCESS_EMAIL}?subject=${encodeURIComponent(
+  "Access request: Customer Support AI Agent"
+)}&body=${encodeURIComponent(
+  "Hi Abhishek,\n\nI'd like access to the Customer Support AI Agent demo.\n\nThanks."
+)}`;
 
 const featured = {
-  title: "Zelyx",
-  tag: "AI Proxy",
-  role: null,
-  tech: ["Next.js 15", "FastAPI", "Postgres", "Docker"],
-  desc: "AI proxy and observability platform that routes LLM calls through a self-hosted proxy, giving teams real-time spend tracking and full audit trails without touching existing application code. Gate engine enforces per-key budget caps, model allowlists, and payment-risk signals, blocking non-compliant calls before they reach the provider. Next.js 15 dashboard covers cost, latency, token usage, and errors by team and model.",
-  live: "https://nexus-alpha-five-55.vercel.app",
+  title: "Customer Support AI Agent",
+  tech: ["FastAPI", "LangGraph", "Next.js", "WebRTC", "pgvector"],
+  desc: "Support agent with streaming chat and live WebRTC voice on one session, so a caller can switch mid-conversation. Five chained tools with human approval before any money moves, Anthropic-to-OpenAI failover, and a tier-aware RAG pipeline that refuses rather than guesses. In-browser observability for first-token latency, cached-token cost, and barge-in.",
+  live: "https://realtime-support-agent.vercel.app",
   github: null,
 };
 
 const projects = [
   {
     num: "01",
-    title: "FinSight",
-    tech: ["Python", "BM25", "XBRL", "ChromaDB", "Docker"],
-    desc: "Grounded financial research agent over live SEC filings. Query router checks an XBRL structured fact store first, then falls back to hybrid BM25 + dense retrieval, so LLM calls go only to ambiguous queries. Three-layer refusal system declines rather than fabricates, and a three-layer eval suite covers retrieval hit@k, gold-number and citation accuracy, and an LLM judge.",
-    tag: "AI / Finance",
+    title: "Zelyx",
+    tech: ["Next.js 15", "FastAPI", "Postgres", "Docker"],
+    desc: "AI proxy that routes LLM calls through a self-hosted gateway for real-time spend tracking and audit trails with no app code changes. Gate engine enforces per-key budget caps, model allowlists, and payment-risk signals. Next.js 15 dashboard covers cost, latency, token, and error breakdowns by team and model.",
+    tag: "AI Proxy",
     accentBg: "#111111",
     accentText: "#F9F7F2",
-    github: "https://github.com/Abhishek-701/FinSight",
-    live: "https://finsight-vh4y.onrender.com/",
+    github: null,
+    live: "https://nexus-alpha-five-55.vercel.app",
   },
   {
     num: "02",
-    title: "CodeContext MCP",
-    tech: ["Python", "tree-sitter", "PostgreSQL", "pgvector", "watchdog"],
-    desc: "Live-indexed codebase context server exposing five structured MCP tools so LLM agents can query codebases that exceed context window limits. A debounced watchdog file watcher and tree-sitter parsing extract Python/JS symbols into PostgreSQL, with pgvector semantic search alongside exact lookups.",
-    tag: "Developer Tools / AI",
+    title: "FinSight",
+    tech: ["Python", "BM25", "XBRL", "ChromaDB", "Docker"],
+    desc: "Grounded financial research agent over live SEC filings. Query router checks an XBRL fact store first, then falls back to hybrid BM25 + dense retrieval, so LLM calls go only to ambiguous queries. Three-layer refusal system and eval suite: retrieval hit@k, gold-number and citation accuracy, and an LLM judge.",
+    tag: "AI / Finance",
     accentBg: "#0047FF",
     accentText: "#EEF0FF",
-    github: "https://github.com/Abhishek-701/codecontext-mcp",
-    live: null,
-  },
-  {
-    num: "03",
-    title: "Polyglot",
-    tech: ["Python", "LangGraph", "faster-whisper", "pgvector", "Anthropic"],
-    desc: "Real-time cross-lingual voice agent for English, Spanish, Hindi, and Mandarin. Answers airline disruption questions from an English policy corpus, with a latency ablation study and a deterministic replay evaluation harness.",
-    tag: "AI / Voice",
-    accentBg: "#0047FF",
-    accentText: "#EEF0FF",
-    github: "https://github.com/Abhishek-701/polyglot",
-    live: null,
-  },
-  {
-    num: "04",
-    title: "Computer-Use Automation",
-    tech: ["TypeScript", "Playwright", "Anthropic", "Zod", "Express"],
-    desc: "Discover-once, replay-many automation for legacy back-office UIs with no API. An LLM learns a task once in a real browser; the run becomes a typed capability artifact that replays deterministically with a policy gate and human takeover when stuck.",
-    tag: "AI / Automation",
-    accentBg: "#111111",
-    accentText: "#F9F7F2",
-    github: "https://github.com/Abhishek-701/computer-use-automation-system",
-    live: null,
+    github: "https://github.com/Abhishek-701/FinSight",
+    live: "https://finsight-vh4y.onrender.com/",
   },
 ];
 
@@ -82,7 +65,6 @@ const Projects = () => (
         <span style={{ color: "#0047FF" }}>built</span>
       </motion.h2>
 
-      {/* Featured — Zelyx */}
       <motion.div
         initial={{ opacity: 0, y: 28 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -91,12 +73,14 @@ const Projects = () => (
         className="mb-6 overflow-hidden rounded-2xl border border-[#E8E4D8] bg-white"
       >
         <div className="grid md:grid-cols-2">
-          {/* Left — content */}
           <div className="flex flex-col justify-between p-8">
             <div>
               <div className="mb-4 flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-[#00C853] px-3 py-0.5 font-mono text-[11px] font-bold uppercase tracking-widest text-white">
                   Live
+                </span>
+                <span className="rounded-full border border-[#E8E4D8] bg-[#F9F7F2] px-3 py-0.5 font-mono text-[11px] font-bold uppercase tracking-widest text-[#888880]">
+                  Password protected
                 </span>
               </div>
 
@@ -120,7 +104,7 @@ const Projects = () => (
               </div>
             </div>
 
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <a
                 href={featured.live}
                 target="_blank"
@@ -129,39 +113,37 @@ const Projects = () => (
               >
                 Visit live demo <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
-              {featured.github && (
-                <a
-                  href={featured.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[#E8E4D8] px-4 py-2 font-mono text-xs font-bold text-[#444440] transition-colors hover:border-[#0047FF]/30"
-                >
-                  <Github className="h-3.5 w-3.5" /> GitHub
-                </a>
-              )}
+              <a
+                href={ACCESS_MAILTO}
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#E8E4D8] px-4 py-2 font-mono text-xs font-bold text-[#444440] transition-colors hover:border-[#0047FF]/30"
+              >
+                <Mail className="h-3.5 w-3.5" /> Email for access
+              </a>
             </div>
           </div>
 
-          {/* Right — dashboard screenshot */}
-          <div className="relative flex items-center justify-center overflow-hidden border-t border-[#E8E4D8] bg-[#F5F5F3] p-4 md:border-l md:border-t-0">
-            <div className="w-full overflow-hidden rounded-lg border border-[#E0DDD6] shadow-lg">
-              <div className="flex items-center gap-1.5 border-b border-[#E0DDD6] bg-[#ECEAE4] px-3 py-2">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F57]" />
-                <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E]" />
-                <span className="h-2.5 w-2.5 rounded-full bg-[#28C840]" />
-                <span className="ml-2 font-mono text-[10px] text-[#999990]">zelyx / overview</span>
-              </div>
-              <img
-                src="/zelyx-dashboard.png"
-                alt="Zelyx dashboard overview"
-                className="w-full object-cover"
-              />
-            </div>
+          <div className="relative flex flex-col justify-center overflow-hidden border-t border-[#E8E4D8] bg-[#111111] p-8 md:border-l md:border-t-0">
+            <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#555550]">
+              Demo access
+            </p>
+            <h4 className="mb-3 font-heading text-xl font-extrabold text-white">
+              Password protected
+            </h4>
+            <p className="mb-6 text-sm leading-relaxed text-[#888880]">
+              The live demo is up at realtime-support-agent.vercel.app. Email me
+              and I’ll send you the password.
+            </p>
+            <a
+              href={ACCESS_MAILTO}
+              className="inline-flex w-fit items-center gap-1.5 rounded-full bg-white px-4 py-2 font-mono text-xs font-bold text-[#111111] transition-opacity hover:opacity-85"
+            >
+              <Mail className="h-3.5 w-3.5" /> {ACCESS_EMAIL}
+            </a>
           </div>
         </div>
       </motion.div>
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p, i) => (
           <motion.article
             key={i}
@@ -171,7 +153,6 @@ const Projects = () => (
             transition={{ delay: i * 0.1 }}
             className="group flex flex-col overflow-hidden rounded-2xl border border-[#E8E4D8] bg-white transition-all duration-300 hover:border-[#0047FF]/30 hover:shadow-[0_12px_48px_rgba(0,71,255,0.1)] hover:-translate-y-1"
           >
-            {/* Card top */}
             <div
               className="flex items-center justify-between px-6 py-5"
               style={{ backgroundColor: p.accentBg }}
@@ -200,7 +181,6 @@ const Projects = () => (
               </div>
             </div>
 
-            {/* Card body */}
             <div className="flex flex-1 flex-col p-6">
               {p.live && (
                 <a
